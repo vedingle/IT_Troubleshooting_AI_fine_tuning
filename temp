@@ -1,0 +1,2 @@
+python -m pip install transformers datasets peft trl accelerate bitsandbytes
+pip3 install torch --index-url https://download.pytorch.org/whl/cu134

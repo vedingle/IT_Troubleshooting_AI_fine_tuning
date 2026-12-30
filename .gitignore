@@ -1,0 +1,10 @@
+
+# Virtual environment
+venv/
+
+# Training dataset
+trainin_new_data.jsonl
+
+# Model outputs
+lora_model/
+Qwen_lora_adpater/
